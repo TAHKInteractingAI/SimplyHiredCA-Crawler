@@ -9,4 +9,4 @@
 9. bấm enter và app bắt đầu quét dữ liệu việc làm
 10. sau khi chạy xong, cuối dòng cửa sổ terminal sẽ có dòng:
 11. ✅ Exported xx jobs to [vị trí nằm cùng với app content]
-12. cửa sổ terminal sẽ đóng sau 10 giây
+12. khi hiện dòng "Press Enter to close...", nhấn enter để đóng cửa sổ terminal
